@@ -1,0 +1,9 @@
+matplotlib==3.10.0
+MissForest==4.2.3
+numpy==1.26.4
+optuna==4.6.0
+pandas==2.2.3
+scikit-learn==1.6.1
+seaborn==0.13.2
+torch==2.3.1
+xgboost==3.0.0
